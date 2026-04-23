@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Lambda build output
+lambda/dist/
+lambda/.build/
+lambda/package/
+
+# Node / Vite
+lovable/node_modules/
+lovable/dist/
+lovable/.vite/
+
+# Env
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
